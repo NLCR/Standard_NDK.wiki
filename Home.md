@@ -1,1 +1,1 @@
-Vítejte ve Wikipedii Standardů NDK
+Vítejte ve Wikipedii Standardů NDK.
