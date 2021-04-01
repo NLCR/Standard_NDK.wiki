@@ -1,0 +1,1 @@
+[Zápisy z jednání Formátového výboru](https://drive.google.com/drive/folders/120SK7YLCm22YmrDezYOlX6jpuoxog7bW?usp=sharing)
